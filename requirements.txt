@@ -1,0 +1,4 @@
+# Optional: only for the FastAPI adapter (app/main.py). Core/CLI/tests need nothing.
+fastapi>=0.110
+uvicorn>=0.29
+pydantic>=2.6
