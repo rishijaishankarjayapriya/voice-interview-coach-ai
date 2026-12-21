@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="Voice Interview Coach session mockup">
+<rect width="960" height="540" rx="24" fill="#0f172a"/>
+<rect x="36" y="32" width="888" height="476" rx="18" fill="#111c33" stroke="#26365c"/>
+<circle cx="72" cy="68" r="7" fill="#f87171"/><circle cx="96" cy="68" r="7" fill="#fbbf24"/><circle cx="120" cy="68" r="7" fill="#34d399"/>
+<text x="150" y="74" font-family="Inter,Arial,sans-serif" font-size="17" fill="#e2e8f0" font-weight="700">Voice Interview Coach AI</text>
+<text x="760" y="74" font-family="Inter,Arial,sans-serif" font-size="13" fill="#7dd3fc">AI Engineer · Q3/5</text>
+<rect x="64" y="104" width="560" height="92" rx="14" fill="#16263f"/>
+<text x="88" y="136" font-family="Inter,Arial,sans-serif" font-size="13" fill="#7dd3fc">INTERVIEWER</text>
+<text x="88" y="164" font-family="Inter,Arial,sans-serif" font-size="19" fill="#f1f5f9">Design a multi-agent workflow</text>
+<text x="88" y="188" font-family="Inter,Arial,sans-serif" font-size="19" fill="#f1f5f9">for a complex, multi-step task.</text>
+<rect x="64" y="216" width="560" height="118" rx="14" fill="#0b3b2e"/>
+<text x="88" y="246" font-family="Inter,Arial,sans-serif" font-size="13" fill="#6ee7b7">YOU · TRANSCRIBED</text>
+<text x="88" y="274" font-family="Inter,Arial,sans-serif" font-size="16" fill="#ecfdf5">Agents share state in a graph; routing sends</text>
+<text x="88" y="298" font-family="Inter,Arial,sans-serif" font-size="16" fill="#ecfdf5">each step to a tool, validation gates the result…</text>
+<g fill="#38bdf8"><rect x="88" y="312" width="6" height="10" rx="3"/><rect x="102" y="306" width="6" height="16" rx="3"/><rect x="116" y="300" width="6" height="22" rx="3"/><rect x="130" y="308" width="6" height="14" rx="3"/><rect x="144" y="304" width="6" height="18" rx="3"/></g>
+<rect x="652" y="104" width="244" height="230" rx="14" fill="#16263f"/>
+<text x="676" y="136" font-family="Inter,Arial,sans-serif" font-size="13" fill="#94a3b8">RUBRIC SCORE</text>
+<text x="676" y="190" font-family="Inter,Arial,sans-serif" font-size="52" fill="#f8fafc" font-weight="800">89</text>
+<text x="752" y="190" font-family="Inter,Arial,sans-serif" font-size="15" fill="#94a3b8">/ 100</text>
+<g font-family="Inter,Arial,sans-serif" font-size="13" fill="#cbd5e1">
+<text x="676" y="224">Coverage</text><rect x="676" y="232" width="196" height="8" rx="4" fill="#26365c"/><rect x="676" y="232" width="176" height="8" rx="4" fill="#38bdf8"/>
+<text x="676" y="262">Structure</text><rect x="676" y="270" width="196" height="8" rx="4" fill="#26365c"/><rect x="676" y="270" width="157" height="8" rx="4" fill="#34d399"/>
+<text x="676" y="300">Depth</text><rect x="676" y="308" width="196" height="8" rx="4" fill="#26365c"/><rect x="676" y="308" width="118" height="8" rx="4" fill="#fbbf24"/>
+</g>
+<rect x="64" y="358" width="832" height="74" rx="14" fill="#1e1b3a"/>
+<text x="88" y="388" font-family="Inter,Arial,sans-serif" font-size="13" fill="#c4b5fd">ADAPTIVE FOLLOW-UP · STRETCH</text>
+<text x="88" y="414" font-family="Inter,Arial,sans-serif" font-size="17" fill="#ede9fe">How do you bound cost and loops when agents can call each other?</text>
+<rect x="64" y="452" width="240" height="36" rx="18" fill="#2563eb"/>
+<text x="96" y="475" font-family="Inter,Arial,sans-serif" font-size="14" fill="#ffffff">● Answer by voice</text>
+<text x="640" y="475" font-family="Inter,Arial,sans-serif" font-size="13" fill="#64748b">UI mockup — offline text demo ships today</text>
+</svg>
